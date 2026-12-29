@@ -1,0 +1,52 @@
+# Food and Drink Infographics
+
+40 slides in one matching visual style.
+
+## [Agenda and Section Dividers](../categories/02_Agenda_and_Section_Dividers.md)
+
+- BUSINESS OVERVIEW · [slide](../../02_Agenda_and_Section_Dividers/BUSINESS_OVERVIEW__Food_and_Drink_Infographic_S035.pptx) · [preview](../../_Thumbnails/02_Agenda_and_Section_Dividers/BUSINESS_OVERVIEW__Food_and_Drink_Infographic_S035.png)
+
+## [Marketing and Market Analysis](../categories/06_Marketing_and_Market_Analysis.md)
+
+- FOOD DELIVERY APPS — 4 items · [slide](../../06_Marketing_and_Market_Analysis/FOOD_DELIVERY_APPS__Food_and_Drink_Infographic_S001.pptx) · [preview](../../_Thumbnails/06_Marketing_and_Market_Analysis/FOOD_DELIVERY_APPS__Food_and_Drink_Infographic_S001.png)
+
+## [Industry and Topic Slides](../categories/21_Industry_and_Topic_Slides.md)
+
+- HAMBURGER INFOGRAPHICS — 7 items · [slide](../../21_Industry_and_Topic_Slides/HAMBURGER_INFOGRAPHICS__Food_and_Drink_Infographic_S002.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/HAMBURGER_INFOGRAPHICS__Food_and_Drink_Infographic_S002.png)
+- PIZZA INFOGRAPHICS — 6 items · [slide](../../21_Industry_and_Topic_Slides/PIZZA_INFOGRAPHICS__Food_and_Drink_Infographic_S003.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/PIZZA_INFOGRAPHICS__Food_and_Drink_Infographic_S003.png)
+- COFEE SHOP · [slide](../../21_Industry_and_Topic_Slides/COFEE_SHOP__Food_and_Drink_Infographic_S004.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/COFEE_SHOP__Food_and_Drink_Infographic_S004.png)
+- DELICIOUS BURGER — 7 items · [slide](../../21_Industry_and_Topic_Slides/DELICIOUS_BURGER__Food_and_Drink_Infographic_S005.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/DELICIOUS_BURGER__Food_and_Drink_Infographic_S005.png)
+- HOT DOG · [slide](../../21_Industry_and_Topic_Slides/HOT_DOG__Food_and_Drink_Infographic_S006.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/HOT_DOG__Food_and_Drink_Infographic_S006.png)
+- Humburger — 7 items · [slide](../../21_Industry_and_Topic_Slides/Humburger__Food_and_Drink_Infographic_S007.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Humburger__Food_and_Drink_Infographic_S007.png)
+- Humburger · [slide](../../21_Industry_and_Topic_Slides/Humburger__Food_and_Drink_Infographic_S008.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Humburger__Food_and_Drink_Infographic_S008.png)
+- Food and Drink Infographics.pptx S9 — 4 items · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S009.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S009.png)
+- Food and Drink Infographics.pptx S10 — 4 items · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S010.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S010.png)
+- Food and Drink Infographics.pptx S11 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S011.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S011.png)
+- Food and Drink Infographics.pptx S12 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S012.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S012.png)
+- Food and Drink Infographics.pptx S13 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S013.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S013.png)
+- COFEE SHOP · [slide](../../21_Industry_and_Topic_Slides/COFEE_SHOP__Food_and_Drink_Infographic_S014.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/COFEE_SHOP__Food_and_Drink_Infographic_S014.png)
+- CHOCOLATE CHIPS COOKIES — 9 items · [slide](../../21_Industry_and_Topic_Slides/CHOCOLATE_CHIPS_COOKIES__Food_and_Drink_Infographic_S015.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/CHOCOLATE_CHIPS_COOKIES__Food_and_Drink_Infographic_S015.png)
+- Food and Drink Infographics.pptx S17 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S017.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S017.png)
+- RESTURENT · [slide](../../21_Industry_and_Topic_Slides/RESTURENT__Food_and_Drink_Infographic_S019.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/RESTURENT__Food_and_Drink_Infographic_S019.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S020.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S020.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S021.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S021.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S022.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S022.png)
+- COUPLE HAVING MEAL · [slide](../../21_Industry_and_Topic_Slides/COUPLE_HAVING_MEAL__Food_and_Drink_Infographic_S023.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/COUPLE_HAVING_MEAL__Food_and_Drink_Infographic_S023.png)
+- BEER · [slide](../../21_Industry_and_Topic_Slides/BEER__Food_and_Drink_Infographic_S024.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/BEER__Food_and_Drink_Infographic_S024.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S025.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S025.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S026.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S026.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S027.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S027.png)
+- COOCKWARE · [slide](../../21_Industry_and_Topic_Slides/COOCKWARE__Food_and_Drink_Infographic_S028.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/COOCKWARE__Food_and_Drink_Infographic_S028.png)
+- DRINK · [slide](../../21_Industry_and_Topic_Slides/DRINK__Food_and_Drink_Infographic_S029.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/DRINK__Food_and_Drink_Infographic_S029.png)
+- COFEE SHOP · [slide](../../21_Industry_and_Topic_Slides/COFEE_SHOP__Food_and_Drink_Infographic_S030.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/COFEE_SHOP__Food_and_Drink_Infographic_S030.png)
+- COFEE SHOP · [slide](../../21_Industry_and_Topic_Slides/COFEE_SHOP__Food_and_Drink_Infographic_S031.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/COFEE_SHOP__Food_and_Drink_Infographic_S031.png)
+- SWEET SHOP · [slide](../../21_Industry_and_Topic_Slides/SWEET_SHOP__Food_and_Drink_Infographic_S032.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/SWEET_SHOP__Food_and_Drink_Infographic_S032.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S033.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S033.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S034.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Food_and_Drink_Infographic_S034.png)
+- Food and Drink Infographics.pptx S36 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S036.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S036.png)
+- Food and Drink Infographics.pptx S38 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S038.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S038.png)
+- Food and Drink Infographics.pptx S39 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S039.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S039.png)
+- Food and Drink Infographics.pptx S40 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S040.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S040.png)
+- Food and Drink Infographics.pptx S41 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S041.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S041.png)
+- Food and Drink Infographics.pptx S42 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S042.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S042.png)
+- Food and Drink Infographics.pptx S43 · [slide](../../21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S043.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Food_and_Drink_Infographic_S043.png)

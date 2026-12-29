@@ -1,0 +1,82 @@
+# business_manza
+
+61 slides in one matching visual style.
+
+## [Services Portfolio and Reviews](../categories/05_Services_Portfolio_and_Reviews.md)
+
+- Portfolio · [slide](../../05_Services_Portfolio_and_Reviews/Portfolio__business_manza_S056.pptx) · [preview](../../_Thumbnails/05_Services_Portfolio_and_Reviews/Portfolio__business_manza_S056.png)
+
+## [Infographics Multi Option](../categories/16_Infographics_Multi_Option.md)
+
+- Single column text · [slide](../../16_Infographics_Multi_Option/Single_column_text__business_manza_S067.pptx) · [preview](../../_Thumbnails/16_Infographics_Multi_Option/Single_column_text__business_manza_S067.png)
+- two column text · [slide](../../16_Infographics_Multi_Option/two_column_text__business_manza_S068.pptx) · [preview](../../_Thumbnails/16_Infographics_Multi_Option/two_column_text__business_manza_S068.png)
+- three column text · [slide](../../16_Infographics_Multi_Option/three_column_text__business_manza_S069.pptx) · [preview](../../_Thumbnails/16_Infographics_Multi_Option/three_column_text__business_manza_S069.png)
+
+## [Minimal and Clean Layouts](../categories/17_Minimal_and_Clean_Layouts.md)
+
+- Business · [slide](../../17_Minimal_and_Clean_Layouts/Business__business_manza_S001.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/Business__business_manza_S001.png)
+- Business · [slide](../../17_Minimal_and_Clean_Layouts/Business__business_manza_S003.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/Business__business_manza_S003.png)
+- We are business · [slide](../../17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S004.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S004.png)
+- We are business · [slide](../../17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S006.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S006.png)
+- We are business · [slide](../../17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S007.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S007.png)
+- We are business · [slide](../../17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S010.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S010.png)
+- We are business · [slide](../../17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S014.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S014.png)
+- creativist · [slide](../../17_Minimal_and_Clean_Layouts/creativist__business_manza_S019.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/creativist__business_manza_S019.png)
+- Meet the · [slide](../../17_Minimal_and_Clean_Layouts/Meet_the__business_manza_S027.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/Meet_the__business_manza_S027.png)
+- business_manza.pptx S38 · [slide](../../17_Minimal_and_Clean_Layouts/Slide__business_manza_S038.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/Slide__business_manza_S038.png)
+- We are business · [slide](../../17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S048.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/We_are_business__business_manza_S048.png)
+- creativist · [slide](../../17_Minimal_and_Clean_Layouts/creativist__business_manza_S061.pptx) · [preview](../../_Thumbnails/17_Minimal_and_Clean_Layouts/creativist__business_manza_S061.png)
+
+## [General Content Layouts](../categories/18_General_Content_Layouts.md)
+
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S009.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S009.png)
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S011.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S011.png)
+- We are business — 3 items · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S013.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S013.png)
+- business_manza.pptx S15 — 4 items · [slide](../../18_General_Content_Layouts/Slide__business_manza_S015.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Slide__business_manza_S015.png)
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S017.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S017.png)
+- creativist — 4 items · [slide](../../18_General_Content_Layouts/creativist__business_manza_S020.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/creativist__business_manza_S020.png)
+- creativist — 3 items · [slide](../../18_General_Content_Layouts/creativist__business_manza_S021.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/creativist__business_manza_S021.png)
+- creativist · [slide](../../18_General_Content_Layouts/creativist__business_manza_S022.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/creativist__business_manza_S022.png)
+- creativist · [slide](../../18_General_Content_Layouts/creativist__business_manza_S023.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/creativist__business_manza_S023.png)
+- creativist · [slide](../../18_General_Content_Layouts/creativist__business_manza_S025.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/creativist__business_manza_S025.png)
+- JOHN DOE — 6 items · [slide](../../18_General_Content_Layouts/JOHN_DOE__business_manza_S028.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/JOHN_DOE__business_manza_S028.png)
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S029.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S029.png)
+- Meet the — 4 items · [slide](../../18_General_Content_Layouts/Meet_the__business_manza_S030.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Meet_the__business_manza_S030.png)
+- team · [slide](../../18_General_Content_Layouts/team__business_manza_S031.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/team__business_manza_S031.png)
+- We are business — 3 items · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S032.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S032.png)
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S033.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S033.png)
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S034.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S034.png)
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S036.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S036.png)
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S037.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S037.png)
+- bibendum porta posuere what sociis — 9 items · [slide](../../18_General_Content_Layouts/Cum__business_manza_S039.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Cum__business_manza_S039.png)
+- We are business — 3 items · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S040.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S040.png)
+- Success — 3 items · [slide](../../18_General_Content_Layouts/Success__business_manza_S041.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Success__business_manza_S041.png)
+- bibendum porta posuere what sociis — 4 items · [slide](../../18_General_Content_Layouts/Cum__business_manza_S042.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Cum__business_manza_S042.png)
+- business_manza.pptx S43 — 3 items · [slide](../../18_General_Content_Layouts/Slide__business_manza_S043.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Slide__business_manza_S043.png)
+- business_manza.pptx S44 — 3 items · [slide](../../18_General_Content_Layouts/Slide__business_manza_S044.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Slide__business_manza_S044.png)
+- bibendum porta posuere what sociis — 6 items · [slide](../../18_General_Content_Layouts/Cum__business_manza_S045.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Cum__business_manza_S045.png)
+- bibendum porta posuere what sociis — 4 items · [slide](../../18_General_Content_Layouts/Cum__business_manza_S046.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Cum__business_manza_S046.png)
+- business_manza.pptx S52 — 6 items · [slide](../../18_General_Content_Layouts/Slide__business_manza_S052.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Slide__business_manza_S052.png)
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S054.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S054.png)
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S058.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S058.png)
+- We are business · [slide](../../18_General_Content_Layouts/We_are_business__business_manza_S059.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/We_are_business__business_manza_S059.png)
+- creativist · [slide](../../18_General_Content_Layouts/creativist__business_manza_S063.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/creativist__business_manza_S063.png)
+- business_manza.pptx S64 — 4 items · [slide](../../18_General_Content_Layouts/Slide__business_manza_S064.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Slide__business_manza_S064.png)
+- Font awesome icons · [slide](../../18_General_Content_Layouts/Font_awesome_icons__business_manza_S087.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Font_awesome_icons__business_manza_S087.png)
+- Font awesome icons · [slide](../../18_General_Content_Layouts/Font_awesome_icons__business_manza_S089.pptx) · [preview](../../_Thumbnails/18_General_Content_Layouts/Font_awesome_icons__business_manza_S089.png)
+
+## [Device Mockups](../categories/22_Device_Mockups.md)
+
+- Product · [slide](../../22_Device_Mockups/Product__business_manza_S047.pptx) · [preview](../../_Thumbnails/22_Device_Mockups/Product__business_manza_S047.png)
+
+## [Icons Maps and Animations](../categories/23_Icons_Maps_and_Animations.md)
+
+- Black icons · [slide](../../23_Icons_Maps_and_Animations/Black_icons__business_manza_S070.pptx) · [preview](../../_Thumbnails/23_Icons_Maps_and_Animations/Black_icons__business_manza_S070.png)
+- Black icons · [slide](../../23_Icons_Maps_and_Animations/Black_icons__business_manza_S071.pptx) · [preview](../../_Thumbnails/23_Icons_Maps_and_Animations/Black_icons__business_manza_S071.png)
+- Black icons · [slide](../../23_Icons_Maps_and_Animations/Black_icons__business_manza_S072.pptx) · [preview](../../_Thumbnails/23_Icons_Maps_and_Animations/Black_icons__business_manza_S072.png)
+- Black icons · [slide](../../23_Icons_Maps_and_Animations/Black_icons__business_manza_S073.pptx) · [preview](../../_Thumbnails/23_Icons_Maps_and_Animations/Black_icons__business_manza_S073.png)
+- Black icons · [slide](../../23_Icons_Maps_and_Animations/Black_icons__business_manza_S077.pptx) · [preview](../../_Thumbnails/23_Icons_Maps_and_Animations/Black_icons__business_manza_S077.png)
+- white icons · [slide](../../23_Icons_Maps_and_Animations/white_icons__business_manza_S078.pptx) · [preview](../../_Thumbnails/23_Icons_Maps_and_Animations/white_icons__business_manza_S078.png)
+- white icons · [slide](../../23_Icons_Maps_and_Animations/white_icons__business_manza_S079.pptx) · [preview](../../_Thumbnails/23_Icons_Maps_and_Animations/white_icons__business_manza_S079.png)
+- white icons · [slide](../../23_Icons_Maps_and_Animations/white_icons__business_manza_S081.pptx) · [preview](../../_Thumbnails/23_Icons_Maps_and_Animations/white_icons__business_manza_S081.png)
+- white icons · [slide](../../23_Icons_Maps_and_Animations/white_icons__business_manza_S086.pptx) · [preview](../../_Thumbnails/23_Icons_Maps_and_Animations/white_icons__business_manza_S086.png)

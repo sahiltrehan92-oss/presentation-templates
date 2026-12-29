@@ -1,0 +1,43 @@
+# Brain Infographics
+
+34 slides in one matching visual style.
+
+## [Charts Pie and Specialty](../categories/08_Charts_Pie_and_Specialty.md)
+
+- Brain Infographics.pptx S25 — 3 items, pie chart · [slide](../../08_Charts_Pie_and_Specialty/Slide__Brain_Infographics_S025.pptx) · [preview](../../_Thumbnails/08_Charts_Pie_and_Specialty/Slide__Brain_Infographics_S025.png)
+
+## [Mindmaps Diagrams and Arrows](../categories/15_Mindmaps_Diagrams_and_Arrows.md)
+
+- Brain Infographics.pptx S1 — 4 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Slide__Brain_Infographics_S001.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Slide__Brain_Infographics_S001.png)
+- survived only five centuries also — 4 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S002.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S002.png)
+- survived only five centuries also · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S003.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S003.png)
+- development codelorem curabitur posuere enviromental · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S004.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S004.png)
+- untitled layout — 5 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S005.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S005.png)
+- untitled layout — 3 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S006.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S006.png)
+- survived only five centuries also · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S007.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S007.png)
+- Great collection of slides easy to edit. — 4 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Great_collection_of_slides_easy__Brain_Infographics_S008.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Great_collection_of_slides_easy__Brain_Infographics_S008.png)
+- untitled layout · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S009.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S009.png)
+- User 2 · [slide](../../15_Mindmaps_Diagrams_and_Arrows/User_2__Brain_Infographics_S010.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/User_2__Brain_Infographics_S010.png)
+- untitled layout · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S011.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S011.png)
+- Analysis · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Analysis__Brain_Infographics_S012.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Analysis__Brain_Infographics_S012.png)
+- Insurance — 10 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Insurance__Brain_Infographics_S013.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Insurance__Brain_Infographics_S013.png)
+- Creativity is the key to success in the future and primary — 8 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Creativity_is_the_key_to_success__Brain_Infographics_S014.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Creativity_is_the_key_to_success__Brain_Infographics_S014.png)
+- QUIT · [slide](../../15_Mindmaps_Diagrams_and_Arrows/QUIT__Brain_Infographics_S015.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/QUIT__Brain_Infographics_S015.png)
+- People Infographic · [slide](../../15_Mindmaps_Diagrams_and_Arrows/People_Infographic__Brain_Infographics_S016.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/People_Infographic__Brain_Infographics_S016.png)
+- Brain Infographics.pptx S17 · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Slide__Brain_Infographics_S017.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Slide__Brain_Infographics_S017.png)
+- Male Users · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Male_Users__Brain_Infographics_S018.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Male_Users__Brain_Infographics_S018.png)
+- untitled layout — 6 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S019.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S019.png)
+- untitled layout — 3 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S020.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S020.png)
+- untitled layout · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S021.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Title_Here__Brain_Infographics_S021.png)
+- untitled layout — 5 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S022.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S022.png)
+- untitled layout — 4 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Your_Awesome_title_here__Brain_Infographics_S023.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Your_Awesome_title_here__Brain_Infographics_S023.png)
+- Brain Infographics.pptx S24 · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Slide__Brain_Infographics_S024.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Slide__Brain_Infographics_S024.png)
+- Brain Infographics — 6 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Brain_Infographics__Brain_Infographics_S027.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Brain_Infographics__Brain_Infographics_S027.png)
+- untitled layout — 4 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S028.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S028.png)
+- untitled layout — 5 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S029.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S029.png)
+- untitled layout — 4 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S030.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S030.png)
+- untitled layout · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S031.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S031.png)
+- Aenean ac viverra neque · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Aenean_ac_viverra_neque__Brain_Infographics_S032.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Aenean_ac_viverra_neque__Brain_Infographics_S032.png)
+- untitled layout · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S033.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Insert_title_here__Brain_Infographics_S033.png)
+- Great title in here — 3 items · [slide](../../15_Mindmaps_Diagrams_and_Arrows/Great_title_in_here__Brain_Infographics_S034.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/Great_title_in_here__Brain_Infographics_S034.png)
+- percent market · [slide](../../15_Mindmaps_Diagrams_and_Arrows/title_here__Brain_Infographics_S035.pptx) · [preview](../../_Thumbnails/15_Mindmaps_Diagrams_and_Arrows/title_here__Brain_Infographics_S035.png)

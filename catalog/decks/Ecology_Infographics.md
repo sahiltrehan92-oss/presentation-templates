@@ -1,0 +1,52 @@
+# Ecology Infographics
+
+40 slides in one matching visual style.
+
+## [Marketing and Market Analysis](../categories/06_Marketing_and_Market_Analysis.md)
+
+- Digital Marketing — 6 items · [slide](../../06_Marketing_and_Market_Analysis/Digital_Marketing__Ecology_Infographics_S039.pptx) · [preview](../../_Thumbnails/06_Marketing_and_Market_Analysis/Digital_Marketing__Ecology_Infographics_S039.png)
+
+## [Industry and Topic Slides](../categories/21_Industry_and_Topic_Slides.md)
+
+- Hydroponics · [slide](../../21_Industry_and_Topic_Slides/Hydroponics__Ecology_Infographics_S001.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Hydroponics__Ecology_Infographics_S001.png)
+- WASTE MANAGEMENT · [slide](../../21_Industry_and_Topic_Slides/WASTE_MANAGEMENT__Ecology_Infographics_S002.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/WASTE_MANAGEMENT__Ecology_Infographics_S002.png)
+- untitled layout · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Ecology_Infographics_S003.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Ecology_Infographics_S003.png)
+- Plastic Waste — 4 items · [slide](../../21_Industry_and_Topic_Slides/Plastic_Waste__Ecology_Infographics_S004.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Plastic_Waste__Ecology_Infographics_S004.png)
+- SOLAR ENERGY · [slide](../../21_Industry_and_Topic_Slides/SOLAR_ENERGY__Ecology_Infographics_S005.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/SOLAR_ENERGY__Ecology_Infographics_S005.png)
+- WIND ENERGY · [slide](../../21_Industry_and_Topic_Slides/WIND_ENERGY__Ecology_Infographics_S006.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/WIND_ENERGY__Ecology_Infographics_S006.png)
+- Ecology Infographics — 3 items · [slide](../../21_Industry_and_Topic_Slides/Ecology_Infographics__Ecology_Infographics_S007.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Ecology_Infographics__Ecology_Infographics_S007.png)
+- Ecosystem Infographics — 8 items · [slide](../../21_Industry_and_Topic_Slides/Ecosystem_Infographics__Ecology_Infographics_S008.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Ecosystem_Infographics__Ecology_Infographics_S008.png)
+- Ecosystem Infographics — 3 items · [slide](../../21_Industry_and_Topic_Slides/Ecosystem_Infographics__Ecology_Infographics_S009.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Ecosystem_Infographics__Ecology_Infographics_S009.png)
+- Ecosystem Infographics — 7 items · [slide](../../21_Industry_and_Topic_Slides/Ecosystem_Infographics__Ecology_Infographics_S010.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Ecosystem_Infographics__Ecology_Infographics_S010.png)
+- Electric Car — 5 items · [slide](../../21_Industry_and_Topic_Slides/Electric_Car__Ecology_Infographics_S011.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Electric_Car__Ecology_Infographics_S011.png)
+- Electric Car — 5 items · [slide](../../21_Industry_and_Topic_Slides/Electric_Car__Ecology_Infographics_S012.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Electric_Car__Ecology_Infographics_S012.png)
+- Go Organic · [slide](../../21_Industry_and_Topic_Slides/Go_Organic__Ecology_Infographics_S013.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Go_Organic__Ecology_Infographics_S013.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S014.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S014.png)
+- FARMING ORGANIC INFOGRAPHICS — 6 items · [slide](../../21_Industry_and_Topic_Slides/FARMING_ORGANIC_INFOGRAPHICS__Ecology_Infographics_S015.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/FARMING_ORGANIC_INFOGRAPHICS__Ecology_Infographics_S015.png)
+- Transportation · [slide](../../21_Industry_and_Topic_Slides/Transportation__Ecology_Infographics_S016.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Transportation__Ecology_Infographics_S016.png)
+- Ecology Infographics.pptx S18 · [slide](../../21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S018.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S018.png)
+- untitled layout — 3 items · [slide](../../21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S019.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S019.png)
+- ANALYSIS — 4 items · [slide](../../21_Industry_and_Topic_Slides/ANALYSIS__Ecology_Infographics_S020.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/ANALYSIS__Ecology_Infographics_S020.png)
+- Ecology Infographics.pptx S21 · [slide](../../21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S021.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S021.png)
+- Ecology Infographics.pptx S22 · [slide](../../21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S022.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S022.png)
+- Ecology Infographics.pptx S23 · [slide](../../21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S023.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S023.png)
+- Ecology Infographics.pptx S24 · [slide](../../21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S024.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S024.png)
+- Ecology Infographics.pptx S25 · [slide](../../21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S025.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S025.png)
+- Ecology Infographics.pptx S26 · [slide](../../21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S026.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S026.png)
+- Alternative Energy · [slide](../../21_Industry_and_Topic_Slides/Alternative_Energy__Ecology_Infographics_S028.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Alternative_Energy__Ecology_Infographics_S028.png)
+- Energy Infographics · [slide](../../21_Industry_and_Topic_Slides/Energy_Infographics__Ecology_Infographics_S029.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Energy_Infographics__Ecology_Infographics_S029.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S030.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S030.png)
+- Ecology Infographics · [slide](../../21_Industry_and_Topic_Slides/Ecology_Infographics__Ecology_Infographics_S031.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Ecology_Infographics__Ecology_Infographics_S031.png)
+- Ecology Infographics.pptx S32 — 8 items · [slide](../../21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S032.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Slide__Ecology_Infographics_S032.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Ecology_Infographics_S033.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Ecology_Infographics_S033.png)
+- Ecology Infographics · [slide](../../21_Industry_and_Topic_Slides/Ecology_Infographics__Ecology_Infographics_S034.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Ecology_Infographics__Ecology_Infographics_S034.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/TITLE_HERE__Ecology_Infographics_S035.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/TITLE_HERE__Ecology_Infographics_S035.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S036.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S036.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S037.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S037.png)
+- survived only five centuries also · [slide](../../21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S038.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Title_Here__Ecology_Infographics_S038.png)
+- Wind Turbine · [slide](../../21_Industry_and_Topic_Slides/Wind_Turbine__Ecology_Infographics_S040.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/Wind_Turbine__Ecology_Infographics_S040.png)
+- BILLION+ · [slide](../../21_Industry_and_Topic_Slides/BILLION__Ecology_Infographics_S041.pptx) · [preview](../../_Thumbnails/21_Industry_and_Topic_Slides/BILLION__Ecology_Infographics_S041.png)
+
+## [Contact and Thank You](../categories/24_Contact_and_Thank_You.md)
+
+- Do you have any questions? · [slide](../../24_Contact_and_Thank_You/Do_you_have_any_questions__Ecology_Infographics_S027.pptx) · [preview](../../_Thumbnails/24_Contact_and_Thank_You/Do_you_have_any_questions__Ecology_Infographics_S027.png)

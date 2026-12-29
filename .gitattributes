@@ -1,0 +1,6 @@
+*.pptx binary
+*.png binary
+*.html text eol=lf linguist-generated
+*.md text eol=lf
+*.jsonl text eol=lf
+*.py text eol=lf

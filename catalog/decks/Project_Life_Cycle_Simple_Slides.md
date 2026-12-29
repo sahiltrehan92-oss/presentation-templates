@@ -1,0 +1,30 @@
+# Project_Life_Cycle_-_Simple_Slides
+
+24 slides in one matching visual style.
+
+## [Processes Cycles and Workflows](../categories/12_Processes_Cycles_and_Workflows.md)
+
+- INITIATION — 3 items · [slide](../../12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S002.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S002.png)
+- INITIATION — 5 items · [slide](../../12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S003.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S003.png)
+- INITIATING · [slide](../../12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S004.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S004.png)
+- INITIATING · [slide](../../12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S005.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S005.png)
+- INITIATING · [slide](../../12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S006.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S006.png)
+- INITIATION — 5 items · [slide](../../12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S007.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S007.png)
+- INITIATING · [slide](../../12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S008.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S008.png)
+- PROJECT LIFE · [slide](../../12_Processes_Cycles_and_Workflows/PROJECT_LIFE__Project_Life_Cycle_Simple_S009.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/PROJECT_LIFE__Project_Life_Cycle_Simple_S009.png)
+- INITIATION · [slide](../../12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S010.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S010.png)
+- You may enter your text here · [slide](../../12_Processes_Cycles_and_Workflows/You_may_enter_your_text_here__Project_Life_Cycle_Simple_S011.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/You_may_enter_your_text_here__Project_Life_Cycle_Simple_S011.png)
+- INITIATION · [slide](../../12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S012.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S012.png)
+- INITIATING · [slide](../../12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S013.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S013.png)
+- INITIATION · [slide](../../12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S014.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S014.png)
+- INITIATING · [slide](../../12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S015.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S015.png)
+- INITIATING · [slide](../../12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S016.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S016.png)
+- INITIATING · [slide](../../12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S017.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S017.png)
+- Initiation · [slide](../../12_Processes_Cycles_and_Workflows/Initiation__Project_Life_Cycle_Simple_S018.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/Initiation__Project_Life_Cycle_Simple_S018.png)
+- INITIATION · [slide](../../12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S019.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S019.png)
+- INITIATION · [slide](../../12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S020.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S020.png)
+- INITIATION · [slide](../../12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S021.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S021.png)
+- INITIATION · [slide](../../12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S022.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATION__Project_Life_Cycle_Simple_S022.png)
+- INITIATING · [slide](../../12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S023.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/INITIATING__Project_Life_Cycle_Simple_S023.png)
+- STAGE — 4 items · [slide](../../12_Processes_Cycles_and_Workflows/STAGE__Project_Life_Cycle_Simple_S024.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/STAGE__Project_Life_Cycle_Simple_S024.png)
+- YOUR LABEL · [slide](../../12_Processes_Cycles_and_Workflows/YOUR_LABEL__Project_Life_Cycle_Simple_S025.pptx) · [preview](../../_Thumbnails/12_Processes_Cycles_and_Workflows/YOUR_LABEL__Project_Life_Cycle_Simple_S025.png)

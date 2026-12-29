@@ -1,0 +1,13 @@
+# Office lock and temp files
+~$*
+*.tmp
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Local working folders
+_GitHub_Package/
+my-decks/
+
+# Graphify working files
+graphify-out/cache/
